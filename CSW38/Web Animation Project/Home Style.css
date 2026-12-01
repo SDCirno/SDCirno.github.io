@@ -1,0 +1,103 @@
+body {
+    background-image: linear-gradient(to bottom, rgb(36, 1, 56), black);
+    background-color: black;
+    background-repeat: no-repeat;
+    margin: 0px;
+    padding: 25px;
+    text-align: center;
+    width: 100%;
+}
+
+img #logo {
+    margin: auto;
+    object-fit: contain;
+    width: 75%;
+    left: auto;
+    display: flex;
+    justify-content: left;
+    flex-wrap: wrap;
+    overflow: none;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: black;
+    height: 25px;
+}
+
+nav a {
+    color: white;
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-right: 1px solid gray;
+    text-decoration: none;
+    text-align: center;
+    float: left;
+    width: 20%;
+}
+
+nav a:last-child {
+    border-right: none;
+}
+
+nav a:hover {
+    background-color: rgb(60, 58, 82);
+    text-decoration: underline;
+}
+
+nav a:active {
+    background-color: rgb(40, 39, 54);
+}
+
+article {
+    display: inline-block;
+    margin: 0px 0px;
+    padding: 20px 10px;
+    width: 500px;
+}
+
+article h2 {
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    color: rgb(165, 0, 0);
+    text-decoration: underline;
+}
+
+article p {
+    color: white;
+    text-indent: 50px;
+    font-family:'Courier New', Courier, monospace;
+}
+
+.secret {
+    font-family: 'Courier New', Courier, monospace;
+    color: rgb(59, 0, 0);
+    font-weight: bold;
+    font-size: xx-large;
+    font-style: italic;
+    font-variant:small-caps;
+    animation: glow 3s ease-in-out infinite alternate;
+}
+
+.container {
+    height: 300px;
+    width: 300px;
+    position: absolute;
+    bottom: -20%;
+    left: 51.25%;
+    transform: translate(-50%, -50%);
+}
+
+.container img {
+    opacity: 0.1;
+}
+
+@keyframes glow {
+    0% { text-shadow: 0 0 5px rgba(252, 122, 122, 0.4);}
+    100% { text-shadow: 0 0 15px rgba(255, 255, 255, 1);}
+}
