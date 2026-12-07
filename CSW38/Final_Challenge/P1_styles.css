@@ -1,0 +1,47 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: #fff;
+  font-size: 1.75rem;
+  font-weight: bold;
+  background-image: url(Bckgrnd.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-attachment: fixed;
+}
+
+#clock {
+  display: flex;
+  position: relative;
+  right: -90.3%;
+  height: 40px;
+  width: 130px;
+  background-color: rgb(54, 54, 54);
+  border: 5px ridge white;
+  border-radius: 15px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: bold;
+
+}
+
+ a {
+  color: inherit;
+}
+
+ nav a {
+  color: #73BEEB;
+}
+
+ header,
+ nav,
+ article,
+ footer {
+  box-sizing: border-box;
+  width: calc(100% - 2rem);
+  max-width: 60rem;
+  margin-right: auto;
+  margin-left: auto;
+  text-align: center;
+}
